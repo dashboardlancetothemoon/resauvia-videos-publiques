@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.467
+Avec ce module, vous saisissez la plaque ou le numéro de série d'un véhicule, et Resauvia demande à un service extérieur ce qu'il en sait, puis remplit la fiche pour vous.
+
+2
+00:00:10.767 --> 00:00:17.067
+Il est fait pour la gestion de la flotte, et vient en plus de Remplir depuis la carte grise, sans le remplacer.
+
+3
+00:00:18.767 --> 00:00:28.400
+Dans Nouveau véhicule, ou sur la fiche d'un véhicule, onglet Réglages : saisissez l'immatriculation. Sans plaque, saisissez le numéro de série.
+
+4
+00:00:28.700 --> 00:00:39.133
+La recherche part seule dès que le numéro est complet. Les champs vides se remplissent, et sous le bouton Remplir depuis la plaque ou le VIN, une phrase dit lesquels.
+
+5
+00:00:39.433 --> 00:00:43.900
+Relisez, puis Enregistrer : rien n'est enregistré avant.
+
+6
+00:00:44.200 --> 00:01:01.600
+La plaque en dit plus que le numéro de série : marque, modèle, énergie, boîte, places, permis, puissance fiscale, mise en service, numéro de série et CO2. Elle est cherchée d'abord, à tout moment, même sur une fiche déjà remplie ; le bouton relance la recherche à la main.
+
+7
+00:01:03.300 --> 00:01:15.733
+Un champ déjà rempli n'est jamais remplacé d'office. S'il diffère de ce qui est trouvé, une fenêtre s'ouvre : pour chaque champ, choisissez Garder la fiche, ou Prendre la valeur trouvée.
+
+8
+00:01:16.033 --> 00:01:27.367
+Puis Valider mes choix ; ou d'un geste, Tout garder, ou Tout remplacer. Fermer la fenêtre garde toute la fiche, et un autre véhicule que celui de la fiche y est signalé.
+
+9
+00:01:29.067 --> 00:01:36.933
+Resauvia calcule ce qu'il peut à partir de la réponse, sans rien redemander. Une valeur calculée le dit, et reste modifiable.
+
+10
+00:01:37.233 --> 00:01:50.800
+Le permis nécessaire, d'après le genre du véhicule ; l'année, d'après la première mise en circulation ; la puissance en chevaux, dans la description. Sous le bouton : l'âge, et le premier contrôle technique, quatre ans après.
+
+11
+00:01:51.100 --> 00:02:01.300
+Une valeur incertaine reste vide : pour un camion ou un car, choisissez le permis à la main. Et passé le premier contrôle technique, notez la date du dernier dans la fiche.
+
+12
+00:02:03.000 --> 00:02:17.500
+Si rien ne revient : aucun véhicule trouvé, vérifiez la plaque, sinon passez par la carte grise. La recherche est indisponible : passez par la carte grise, ou saisissez les champs ; si cela dure, prévenez votre administrateur.
+
+13
+00:02:19.200 --> 00:02:29.700
+Seule la plaque ou le numéro de série part vers le service extérieur : jamais un nom, ni celui de votre organisation. La réponse ne porte ni le titulaire ni son adresse.
+
+14
+00:02:30.000 --> 00:02:40.600
+Chaque recherche est notée au journal du véhicule, et payée par votre organisation : un numéro déjà cherché ne l'est pas deux fois dans la journée, et un plafond par jour protège d'une erreur.
