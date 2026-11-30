@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.467
+Une personne a les droits de tous ses groupes. Un droit ne se donne jamais à une personne : mettez-la dans un groupe. Et le droit Administrer donne tous les autres.
+
+2
+00:00:12.167 --> 00:00:23.667
+Dans Administration, Personnes, cliquez sur Inviter une personne : son prénom, son nom, son adresse mail, qui sera son identifiant, son service et ses groupes.
+
+3
+00:00:23.967 --> 00:00:33.267
+Inviter : elle reçoit un lien valable sept jours pour choisir son mot de passe. Les onglets séparent les personnes actives, invitées et désactivées.
+
+4
+00:00:33.567 --> 00:00:45.133
+Lien expiré ? Sur la fiche, Renvoyer l'invitation. Personnes préparées sans mail, ou liens expirés : Inviter ces personnes les invite toutes d'un coup. Et une liste entière s'importe.
+
+5
+00:00:46.833 --> 00:00:57.500
+La fiche d'une personne : son nom, son adresse, son service, ses groupes, son supérieur et ses horaires de travail. Changer l'adresse change son identifiant.
+
+6
+00:00:57.800 --> 00:01:08.067
+À côté, le compte : état, dernière connexion, sessions ouvertes ; et l'historique de ses dernières actions. Une fiche marquée Annuaire se modifie dans l'annuaire.
+
+7
+00:01:09.767 --> 00:01:31.233
+Chaque installation de Resauvia a au plus trois comptes de maintenance, tous nommés Support Resauvia, pour vous dépanner. Le compte du support, un seul, est tenu par l'équipe du support de Resauvia ; les deux autres, s'ils existent, sont nominatifs. Ils ont tous les droits, ne comptent pas dans votre licence, et n'apparaissent ni dans la liste des personnes, ni dans le Journal des actions.
+
+8
+00:01:31.533 --> 00:01:50.000
+Le support ne s'en sert qu'à votre demande, ou pour corriger un incident dont il vous informe. Chaque connexion exige un code envoyé à l'adresse du compte ; son heure, son adresse et le compte connecté sont gardés treize mois. Sur un serveur installé chez vous, aucun n'est actif d'office : ils ne s'activent qu'avec vous.
+
+9
+00:01:51.700 --> 00:02:02.367
+Pour le départ d'un agent : sur sa fiche, décochez Compte actif, puis Enregistrer. Ses sessions sont fermées, ses liens ne marchent plus, et son permis est retiré.
+
+10
+00:02:02.667 --> 00:02:14.933
+Relisez ses réservations à venir : elles ne sont pas annulées. Le compte est effacé tout seul après douze mois ; Effacer maintenant le fait tout de suite, et Télécharger ses données répond à une demande d'accès.
+
+11
+00:02:15.233 --> 00:02:20.567
+Vous ne pouvez pas désactiver votre propre compte, ni la dernière personne qui administre.
+
+12
+00:02:22.267 --> 00:02:37.567
+Votre mot de passe est redemandé pour les actions sensibles : donner le droit d'administrer, changer une adresse mail, régler une connexion, effacer un compte. Et un compte qui administre, à sa première connexion unique, confirme une fois avec son mot de passe Resauvia.
+
+13
+00:02:39.267 --> 00:02:48.267
+Dans Administration, Groupes et droits, Nouveau groupe : un nom, une description parlante, et ses droits. Puis Créer le groupe.
+
+14
+00:02:48.567 --> 00:03:03.000
+Une organisation neuve a déjà ses groupes de départ : renommez-les, adaptez leurs droits. Un groupe sans droit sert à désigner des personnes ailleurs, par exemple les gestionnaires d'une salle. Un groupe ne se supprime pas : retirez-lui ses droits.
+
+15
+00:03:04.700 --> 00:03:12.567
+Réserver des salles ou des bureaux, et les gérer : fiches et catégories. Réserver des véhicules, et gérer la flotte.
+
+16
+00:03:12.867 --> 00:03:20.733
+Réserver pour son service, ou pour tous : choisir un autre bénéficiaire. Voir l'historique de toutes les réservations.
+
+17
+00:03:21.033 --> 00:03:26.200
+Voir le planning des agents, et saisir leurs plages. Gérer la documentation.
+
+18
+00:03:26.500 --> 00:03:37.800
+Administrer l'organisation donne tous les autres droits : l'administrateur gère toutes les ressources, ses réservations sont confirmées tout de suite, et il voit l'objet des réservations confidentielles.
+
+19
+00:03:39.500 --> 00:03:48.900
+Dans Administration, Services, Nouveau service : un nom, un code, et le service auquel il est rattaché ; les directions d'abord.
+
+20
+00:03:49.200 --> 00:04:00.367
+Le responsable d'un service approuve les réservations posées pendant une absence de ses agents qui n'ont pas de N+1. Sans supérieur ni responsable, les gestionnaires de la ressource décident.
+
+21
+00:04:00.667 --> 00:04:11.600
+Les horaires de travail, d'une personne, d'un groupe ou d'un service, changent seulement l'affichage des plannings. Et nommez les services comme dans l'annuaire : un import les reconnaît par leur nom.

@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:07.200
+Ce guide couvre les mails envoyés, la licence, le journal des actions, et les bons réflexes de sécurité.
+
+2
+00:00:08.900 --> 00:00:16.767
+Administration, Mails envoyés : tous les mails de Resauvia, du plus récent au plus ancien. Un clic ouvre le mail.
+
+3
+00:00:17.067 --> 00:00:27.100
+Simulé : l'envoi réel n'est pas activé, le mail ne part pas. Puis en attente, envoyé, ou échec, avec l'erreur affichée dans le mail.
+
+4
+00:00:27.400 --> 00:00:40.533
+L'envoi réel se règle sur le serveur ; le service informatique règle aussi SPF, DKIM et DMARC, sinon les mails finissent en indésirables. Pendant la simulation, transmettez vous-même les liens d'invitation.
+
+5
+00:00:42.233 --> 00:00:55.800
+Administration, Licence. Sur la plupart des serveurs, elle n'est pas exigée : rien à faire. Sinon, donnez au support de Resauvia l'identifiant de l'organisation, et collez le fichier reçu dans Importer une licence.
+
+6
+00:00:56.100 --> 00:01:09.767
+Une licence dure un an. Vous êtes prévenus avant sa fin : un bandeau soixante jours avant, puis un mail à trente et à sept jours. Terminée, plus personne ne se connecte ; rien n'est effacé, tout rouvre avec la nouvelle licence.
+
+7
+00:01:10.067 --> 00:01:19.700
+Elle peut plafonner les comptes actifs et les ressources actives. Et chaque module est inclus ou non : un module non inclus est caché partout, ses données gardées.
+
+8
+00:01:21.400 --> 00:01:30.333
+Chaque fiche montre son historique. Et Administration, Journal des actions, montre tout : qui a fait quoi, quand, sur quelle fiche.
+
+9
+00:01:30.633 --> 00:01:37.867
+Surtout, ce qui a changé, de quoi à quoi : par exemple, le nom d'un service, avant et après.
+
+10
+00:01:38.167 --> 00:01:45.100
+Cherchez une personne ou une fiche par son nom, filtrez par type de fiche ou par date, et exportez.
+
+11
+00:01:45.400 --> 00:01:56.167
+Une réservation confidentielle que vous ne voyez pas reste masquée. Et ne vont jamais au journal : le motif d'une absence, la raison d'un refus, les mots de passe et les codes.
+
+12
+00:01:57.867 --> 00:02:05.733
+Le droit d'administrer donne tout : deux ou trois personnes, pas moins de deux. Pour les gestionnaires, des groupes avec les seuls droits utiles.
+
+13
+00:02:06.033 --> 00:02:20.633
+La double authentification s'impose dans Paramètres, Connexion : à ceux qui administrent, d'office, à ceux qui gèrent, ou à tous. Téléphone perdu sans code de secours : vérifiez que c'est bien la personne, puis réinitialisez.
+
+14
+00:02:20.933 --> 00:02:35.067
+Les clés d'accès servent de second facteur ; la connexion sans mot de passe s'ouvre aussi dans Paramètres. Les mots de passe ont douze caractères ; cinq essais manqués, quinze minutes d'attente ; et une heure sans activité ferme la session.
+
+15
+00:02:36.767 --> 00:02:48.167
+Une alerte de sécurité part au support de Resauvia, et en copie à votre service informatique, quand des essais de connexion en rafale sont bloqués, ou que le droit d'administrer est donné ou retiré.
+
+16
+00:02:48.467 --> 00:03:03.767
+Aussi quand une adresse de connexion change, qu'une double authentification est réinitialisée, qu'un compte qui administre se connecte depuis un appareil jamais vu, ou qu'une personne exporte dix listes en dix minutes. Chaque mail dit quoi, qui, et que faire.
+
+17
+00:03:05.467 --> 00:03:15.367
+Au départ d'un agent : décochez Compte actif ; titulaire d'un bureau partagé, changez le titulaire ; seul gestionnaire d'un groupe, ajoutez quelqu'un.
+
+18
+00:03:15.667 --> 00:03:26.733
+Puis ses réservations à venir : annulez-les, ou changez le bénéficiaire. Et s'il administrait, vérifiez qu'il en reste deux. Avec l'annuaire, la désactivation se fait seule.
