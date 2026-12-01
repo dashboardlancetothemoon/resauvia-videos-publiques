@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:08.700
+L'atelier : suivre le travail de l'atelier de la flotte, de la demande à la clôture, et garder le coût réel de chaque entretien.
+
+2
+00:00:09.000 --> 00:00:17.700
+Tout part de Traiter, Atelier : ce qu'il y a à faire, les ordres de travail, le planning, les gammes, les contrôles et les coûts.
+
+3
+00:00:19.400 --> 00:00:29.100
+Deux rôles. Le gestionnaire d'atelier crée, chiffre, valide, planifie et clôt les ordres de travail, lit leurs coûts et règle les taux.
+
+4
+00:00:29.400 --> 00:00:37.533
+Le mécanicien voit les ordres, saisit son travail, déclare C'est fait et demande des travaux. Il ne voit jamais un montant.
+
+5
+00:00:37.833 --> 00:00:49.700
+L'administrateur les donne dans Administration, Groupes : Gestion de l'atelier, ou Atelier : mécaniciens. La gestion de la flotte, elle, garde tout et gère aussi l'atelier.
+
+6
+00:00:51.400 --> 00:00:56.933
+L'administrateur ouvre Réglages, Règles de la flotte, panneau Atelier.
+
+7
+00:00:57.233 --> 00:01:05.100
+Groupe de l'atelier : le groupe de vos mécaniciens. Il ne peut pas s'agir d'un groupe qui administre. Puis Enregistrer.
+
+8
+00:01:05.400 --> 00:01:14.333
+Ce groupe est l'équipe : ses membres voient les séjours à l'atelier dans Mon planning, reçoivent les mails de l'atelier et se choisissent comme technicien.
+
+9
+00:01:16.033 --> 00:01:26.367
+Dans Traiter, Atelier, Taux horaires : Ajouter un taux, son nom, mécanique, carrosserie, électricité, et son montant hors taxes de l'heure.
+
+10
+00:01:26.667 --> 00:01:35.433
+Un temps saisi garde le taux du jour : changer un taux ne refait le coût d'aucun ordre. La main-d'œuvre de l'atelier ne porte pas de TVA.
+
+11
+00:01:37.133 --> 00:01:42.533
+L'accueil de l'atelier : un panneau par chose à faire, les ordres les plus urgents d'abord.
+
+12
+00:01:42.833 --> 00:01:55.500
+Demandes à décider, retour dépassé, en cours, en attente de pièces, finis à clore, validés à planifier, à venir sous quatorze jours, contrôles réglementaires et échéances de la flotte.
+
+13
+00:01:55.800 --> 00:02:04.333
+Le nom d'un ordre ouvre sa fiche ; Tout voir ouvre la liste complète du panneau ; Nouvel ordre crée un ordre de travail.
+
+14
+00:02:04.633 --> 00:02:13.300
+Le mécanicien a le même accueil, avec ce qu'il a à faire : ses demandes à diagnostiquer d'abord, jamais les ordres à clore ni les échéances.
+
+15
+00:02:15.000 --> 00:02:23.200
+Pour créer un ordre : Nouvel ordre. Le véhicule et le type de travail, l'objet en quelques mots, et la priorité.
+
+16
+00:02:23.500 --> 00:02:32.733
+Le séjour à l'atelier, si vous le connaissez : l'arrivée et le retour. Le véhicule ne se réserve pas pendant ce temps. Laissez vide pour planifier plus tard.
+
+17
+00:02:33.033 --> 00:02:37.900
+Créer l'ordre : il reçoit son numéro, et il est validé d'office.
+
+18
+00:02:38.200 --> 00:02:48.133
+Un mécanicien, ou un agent qui réserve des véhicules, demande des travaux par le même écran : la gestion valide ou refuse, et le demandeur est prévenu par mail.
+
+19
+00:02:49.833 --> 00:03:00.433
+Un ordre suit ses étapes : diagnostic, chiffrage, validation, séjour planifié, travail commencé, C'est fait, puis clôture par la gestion.
+
+20
+00:03:00.733 --> 00:03:11.400
+Dans le panneau Le travail, notez les travaux faits. Ajouter un temps : le technicien, le jour, la durée et le taux, une ligne par technicien et par jour.
+
+21
+00:03:11.700 --> 00:03:19.733
+Ajouter une pièce : désignation, référence, quantité. La gestion ajoute le prix hors taxes et la TVA.
+
+22
+00:03:20.033 --> 00:03:28.233
+Enregistrer le travail, autant de fois qu'il le faut. Le travail fini : C'est fait. La gestion reçoit un mail avec son résumé.
+
+23
+00:03:28.533 --> 00:03:36.167
+La gestion lit le coût en bas, en direct : pièces et main-d'œuvre hors taxes, TVA, total toutes taxes.
+
+24
+00:03:36.467 --> 00:03:45.167
+Pour finir, Clore l'ordre : vérifiez le compteur proposé, puis Clore l'ordre. Le coût est gardé, plus rien ne s'y écrit.
+
+25
+00:03:45.467 --> 00:03:52.867
+L'entretien passe dans l'Historique du véhicule, ses échéances repartent, et son coût compte une fois dans le tableau de bord de la flotte.
+
+26
+00:03:54.567 --> 00:04:00.367
+Dans Planning, Équipe et postes : cochez les types de travail que chaque technicien sait faire.
+
+27
+00:04:00.667 --> 00:04:05.800
+Puis vos postes de travail : vos ponts, vos fosses, votre aire de lavage.
+
+28
+00:04:07.500 --> 00:04:12.733
+Sur l'ordre, panneau Qui fait le travail : le type de travail et le poste.
+
+29
+00:04:13.033 --> 00:04:21.267
+Cochez les techniciens : ceux qui ont la compétence sont en tête. Puis le temps prévu, et Enregistrer la planification.
+
+30
+00:04:21.567 --> 00:04:26.700
+Un poste ne reçoit qu'un ordre à la fois. Les techniciens affectés reçoivent un mail.
+
+31
+00:04:28.400 --> 00:04:37.967
+Le planning montre la semaine, par technicien : ses ordres de chaque jour et sa charge. La ligne Sans technicien montre les ordres à affecter.
+
+32
+00:04:38.267 --> 00:04:44.233
+Puis par poste de travail. Au-delà de sept heures dans un jour, le technicien est en surcharge.
+
+33
+00:04:45.933 --> 00:04:53.733
+Une gamme décrit un travail que l'atelier refait souvent. Gammes d'entretien, Nouvelle gamme : son nom et son type d'entretien.
+
+34
+00:04:54.033 --> 00:04:57.533
+Ses tâches et ses pièces à préparer, une par ligne.
+
+35
+00:04:57.833 --> 00:05:04.033
+Puis l'opération du plan d'entretien qu'elle réalise, et la case Créer l'ordre de travail d'office.
+
+36
+00:05:05.733 --> 00:05:15.200
+Sur l'ordre, panneau Tâches : le mécanicien coche les tâches faites, puis Enregistrer les tâches. Chacune garde qui l'a faite, et quand.
+
+37
+00:05:15.500 --> 00:05:21.933
+Le gestionnaire applique une gamme : ses tâches s'ajoutent à l'ordre. Rien n'est sorti du stock d'office.
+
+38
+00:05:23.633 --> 00:05:34.900
+Quand une opération du plan d'entretien est à prévoir ou en retard, sa gamme crée l'ordre de travail d'office : validé, à planifier, en priorité haute s'il est en retard.
+
+39
+00:05:35.200 --> 00:05:43.700
+La gestion de l'atelier reçoit un mail. Un seul ordre par échéance ; à sa clôture, l'opération est notée faite et son échéance repart.
+
+40
+00:05:45.400 --> 00:05:51.067
+Les contrôles réglementaires : un engin de levage, un tachygraphe, un extincteur.
+
+41
+00:05:51.367 --> 00:05:59.967
+Dans Contrôles, chaque véhicule suivi, son état et sa prochaine échéance : dépassé, à faire, bientôt, ou à jour.
+
+42
+00:06:00.267 --> 00:06:09.500
+Types de contrôle : le nom, tous les combien de mois, et le rappel. Puis Suivre un contrôle : le véhicule et le contrôle.
+
+43
+00:06:11.200 --> 00:06:19.000
+Ouvrez le contrôle : la date et le résultat, l'organisme et la référence du rapport. Puis Noter le contrôle.
+
+44
+00:06:19.300 --> 00:06:27.233
+L'échéance suivante est calculée. Non conforme, les observations sont demandées, et l'écran propose de créer un ordre de travail.
+
+45
+00:06:28.933 --> 00:06:38.500
+Sur l'ordre, panneau Imputation : le service à qui revient le coût, et le code d'imputation de votre comptabilité. Puis Enregistrer l'imputation.
+
+46
+00:06:38.800 --> 00:06:43.333
+Le choix est retenu pour le véhicule, et se corrige même sur un ordre clos.
+
+47
+00:06:45.033 --> 00:06:54.100
+Dans Coûts, choisissez la période : le total des ordres clos, puis le coût par service et par code d'imputation, les plus coûteux d'abord.
+
+48
+00:06:54.400 --> 00:07:00.900
+Seuls les ordres clos comptent, au coût gardé à leur clôture. L'écran dit combien il en reste à imputer.
+
+49
+00:07:01.200 --> 00:07:06.700
+Fichier d'échange : les mêmes ordres, une ligne chacun, pour votre logiciel comptable.
+
+50
+00:07:08.400 --> 00:07:14.500
+Avant l'ouverture, votre atelier se prépare dans le dossier de préparation, avec le support de Resauvia.
+
+51
+00:07:14.800 --> 00:07:25.733
+Les taux, les postes, les compétences, les gammes, les contrôles suivis, les codes d'imputation et les fournisseurs. Les ordres de travail, eux, ne se reprennent pas.
+
+52
+00:07:27.433 --> 00:07:33.567
+Sur la fiche du véhicule, onglet Papiers et échéances, panneau Planifier un entretien.
+
+53
+00:07:33.867 --> 00:07:38.367
+Indiquez le type d'entretien, l'arrivée à l'atelier et le retour.
+
+54
+00:07:38.667 --> 00:07:49.100
+Planifiez : un ordre de travail est créé. Le véhicule ne se réserve plus pendant ce temps, et les réservations touchées sont prévenues, avec un véhicule libre de la même catégorie.
+
+55
+00:07:49.400 --> 00:07:56.167
+Au retour, Retour de l'atelier : le compteur, le coût, les travaux. L'ordre est clos.
+
+56
+00:07:56.467 --> 00:08:03.200
+Depuis le planning des véhicules : cliquez sur une case libre, puis Plus d'options, Planifier un entretien.
+
+57
+00:08:03.500 --> 00:08:08.833
+La flotte retrouve les ordres et les photos sur la fiche du véhicule, et les imprime en PDF.
+
+58
+00:08:10.533 --> 00:08:18.633
+Sur son téléphone, le mécanicien touche l'onglet Atelier. Mon travail du jour montre ses ordres du jour, dans l'ordre du planning.
+
+59
+00:08:18.933 --> 00:08:27.033
+En haut de l'ordre, À faire sur cet ordre : Commencer le travail, Mon temps d'aujourd'hui, les photos, et C'est fait.
+
+60
+00:08:28.733 --> 00:08:36.200
+Le mécanicien retrouve aussi le séjour dans Mon planning : bouton Voir, puis Ordre de travail, et C'est fait.
+
+61
+00:08:36.500 --> 00:08:42.467
+Pas déclaré fini au retour prévu : la gestion et l'atelier reçoivent un mail, une fois.

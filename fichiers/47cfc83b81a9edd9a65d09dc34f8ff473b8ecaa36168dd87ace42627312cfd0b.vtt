@@ -1,0 +1,141 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:07.533
+Ce guide range les ressources dans des lieux, puis règle pour chacune qui la voit, qui la réserve et qui valide.
+
+2
+00:00:09.233 --> 00:00:20.400
+Dans Administration, Lieux, Nouveau lieu : un nom, un type, site, bâtiment, étage ou zone, et le lieu qui le contient. L'ordre range les étages.
+
+3
+00:00:20.700 --> 00:00:30.667
+L'adresse d'un site ou d'un bâtiment sert de départ aux trajets des véhicules garés là. Un site d'Alsace-Moselle ou d'outre-mer a ses jours fériés et sa zone de vacances.
+
+4
+00:00:30.967 --> 00:00:37.300
+Déplacer un lieu emporte tout ce qu'il contient. Et un import de ressources crée les lieux qui manquent.
+
+5
+00:00:37.600 --> 00:00:50.200
+Seul un lieu vide se supprime : Supprimer, au bout de sa ligne. La fenêtre dit ce qui change, ou pourquoi il sert encore. Puis Supprimer : c'est définitif, et noté au journal.
+
+6
+00:00:51.900 --> 00:01:06.100
+Dans Réglages, Catégories : les catégories de réservation, comme réunion ou formation, colorent le planning par catégorie. Les catégories de ressources sont proposées sur les fiches ; celles des véhicules se règlent avec la flotte.
+
+7
+00:01:07.800 --> 00:01:20.567
+Sur une catégorie de ressources, trois règles : au plus tant de jours à l'avance, au moins tant d'heures avant, et au plus tant de réservations à venir par personne. Vide : sans limite.
+
+8
+00:01:20.867 --> 00:01:28.033
+La confirmation de présence, demandée tant d'heures avant : sans confirmation au début, la réservation est libérée.
+
+9
+00:01:28.333 --> 00:01:37.233
+Une ressource peut avoir les siennes, sur sa fiche. La gestion de la ressource n'est pas soumise aux trois premières règles, et qui réserve voit la règle en clair.
+
+10
+00:01:38.933 --> 00:01:52.167
+Le formulaire peut demander plus, comme le nombre d'enfants. Dans Réglages, Champs du formulaire, Nouveau champ : un libellé, puis le genre, texte, nombre, oui ou non, ou liste de choix.
+
+11
+00:01:52.467 --> 00:01:58.200
+Obligatoire si besoin, et qui lit les réponses : tous, ou la gestion seulement.
+
+12
+00:01:58.500 --> 00:02:10.700
+Demandé pour : les salles, les bureaux, les véhicules, et au choix certaines catégories. Vous ne cochez que ce que vous gérez ; l'administrateur, tout. Puis Créer le champ.
+
+13
+00:02:11.000 --> 00:02:20.800
+Les réponses se lisent sur la fiche, et en colonnes dans Toutes les réservations. Un champ retiré garde ses réponses. Et ne demandez jamais de donnée sensible.
+
+14
+00:02:22.500 --> 00:02:29.433
+Les caractéristiques décrivent vos ressources pour les retrouver : un tableau blanc, une surface, un accès par badge.
+
+15
+00:02:29.733 --> 00:02:37.600
+Réglages, Caractéristiques, Nouvelle caractéristique. Donnez son nom, puis cochez les familles de ressources qui la portent.
+
+16
+00:02:37.900 --> 00:02:46.367
+Choisissez son genre : oui ou non, un nombre avec son unité, ou une liste de choix. Puis Créer la caractéristique.
+
+17
+00:02:46.667 --> 00:02:53.967
+Elle apparaît sur la fiche de chaque ressource de ces familles, panneau Caractéristiques : remplissez-la, puis Enregistrer.
+
+18
+00:02:54.267 --> 00:03:03.767
+Chacun règle celles des familles qu'il gère. Une caractéristique retirée n'est plus proposée ; ses valeurs restent, et chaque changement va au journal de la ressource.
+
+19
+00:03:05.467 --> 00:03:15.267
+Ensuite, ce que la recherche propose en plus du moment, du lieu et de la catégorie : Réglages, Caractéristiques, Choisir les critères de recherche.
+
+20
+00:03:15.567 --> 00:03:28.333
+Choisissez la famille, et, si vous avez plusieurs sites, toute l'organisation ou un site. Cochez cinq critères au plus : des caractéristiques, l'usage, l'équipement. Puis Enregistrer.
+
+21
+00:03:28.633 --> 00:03:39.700
+Sans choix, la recherche propose l'usage et l'équipement. Les mêmes critères valent dans Réserver et dans Disponibilités à une date. Les véhicules gardent les leurs, dans les Règles de la flotte.
+
+22
+00:03:41.400 --> 00:03:49.033
+Enfin, les usages : ce qu'on fait d'une ressource, comme un conseil municipal, une formation ou un déménagement.
+
+23
+00:03:49.333 --> 00:04:00.100
+Réglages, Usages, Nouvel usage. Son nom, les familles qui peuvent l'accueillir, puis la valeur attendue pour chaque caractéristique demandée, ou Peu importe.
+
+24
+00:04:00.400 --> 00:04:07.333
+Pour une salle, un usage peut aussi demander des équipements, comme le tatami du judo. Puis Créer l'usage.
+
+25
+00:04:07.633 --> 00:04:18.433
+Une ressource convient quand sa fiche répond à tout ce que l'usage demande. Dans le formulaire de réservation, le champ Usage, facultatif, propose ceux que la ressource accueille.
+
+26
+00:04:20.133 --> 00:04:29.600
+Dans Réglages, Salles et bureaux, Nouvelle salle : un numéro court et unique, un nom, une catégorie, un lieu, et les places.
+
+27
+00:04:29.900 --> 00:04:37.467
+La fiche a ses onglets : présentation, réservation, configurations et services, matériel et carnet de bord.
+
+28
+00:04:37.767 --> 00:04:52.267
+Un regroupement réunit deux salles : le réserver bloque les deux. Les nuitées donnent une arrivée et un départ à heure fixe ; la segmentation, un créneau par jour. Et un bureau partagé a un titulaire : il se réserve pendant ses absences.
+
+29
+00:04:53.967 --> 00:05:05.067
+Onglet Réservation, le même pour toutes les ressources. Qui peut réserver : tous ceux qui voient son planning, ou ses gestionnaires seulement. Puis : faut-il une validation ?
+
+30
+00:05:05.367 --> 00:05:10.133
+Visibilité : publique, ou privée, pour les seuls groupes choisis.
+
+31
+00:05:10.433 --> 00:05:21.967
+Les groupes : les gestionnaires valident, rendent indisponible et voient tout ; les prioritaires réservent sans validation ; les autorisés voient et réservent une ressource privée.
+
+32
+00:05:22.267 --> 00:05:36.300
+Installation et rangement bloquent des minutes avant et après chaque réservation. Avec une validation, il faut au moins un groupe gestionnaire. Et décocher Active retire la ressource du planning, sans annuler ses réservations à venir.
+
+33
+00:05:38.000 --> 00:05:51.733
+Panneau Règles d'annulation : ajoutez une règle, avec un délai, et ce qui se passe en deçà : ne plus pouvoir annuler, prévenir le demandeur, ou prévenir les gestionnaires. La frise montre ce que vit le demandeur.
+
+34
+00:05:52.033 --> 00:05:57.567
+Les mêmes règles valent pour déplacer tard une réservation, et les gestionnaires peuvent toujours annuler.
+
+35
+00:05:59.267 --> 00:06:12.933
+Pour bloquer une ressource, au planning : Plus d'options, Rendre indisponible ; pour un véhicule, sur son incident : Véhicule immobilisé. Les réservations déjà prises ne sont pas annulées : prévenez leurs auteurs.
