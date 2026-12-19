@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:08.700
+Une carte des véhicules équipés d'un boîtier : où ils sont garés, et lesquels sont les plus proches d'une adresse par la route, pour y envoyer quelqu'un.
+
+2
+00:00:09.000 --> 00:00:14.400
+Jamais une personne sur la carte : seulement des véhicules, et seulement à l'arrêt.
+
+3
+00:00:14.700 --> 00:00:27.600
+Elle s'ouvre dans Piloter, Carte de la flotte, ou dans Flotte, Carte. Pour la donner à d'autres que la flotte : le droit Voir la carte de la flotte, sur un groupe, dans Administration, Groupes.
+
+4
+00:00:27.900 --> 00:00:38.700
+Pour être prévenu quand un véhicule s'arrête hors de sa zone : sur la carte, Zones des véhicules. Et pour voir où un véhicule s'est arrêté ces derniers jours : Voir les arrêts.
+
+5
+00:00:40.400 --> 00:00:45.467
+Un véhicule libre, garé : son repère vert, là où il a été garé.
+
+6
+00:00:45.767 --> 00:00:52.067
+En réservation, à l'arrêt : son repère violet, là où il s'est arrêté à la fin de son dernier trajet.
+
+7
+00:00:52.367 --> 00:00:59.200
+Immobilisé par un incident : son repère rouge, marqué immobilisé, à sa dernière position.
+
+8
+00:00:59.500 --> 00:01:10.567
+En route, contact mis : aucune position ; il n'est que dans la liste, En route. Un véhicule sans boîtier, ou pas encore relevé, est lui aussi dans la liste seulement.
+
+9
+00:01:10.867 --> 00:01:25.133
+Un véhicule de fonction hors d'un prêt accepté, ou gardé à domicile hors des horaires de travail de son conducteur : position cachée. Pas de repère, et il n'est ni dans les plus proches, ni dans la zone couverte, ni dans l'alerte loin de son site.
+
+10
+00:01:25.433 --> 00:01:34.733
+Jamais le parcours d'un véhicule, jamais un véhicule qui roule : la position n'est connue qu'à l'arrêt. Et jamais le nom d'une personne sur la carte.
+
+11
+00:01:35.033 --> 00:01:42.933
+Un véhicule immobilisé ne peut pas partir : il n'est ni dans les plus proches, ni dans la zone couverte, ni dans l'alerte loin de son site.
+
+12
+00:01:43.233 --> 00:01:49.667
+Un point orange à côté du numéro : le carburant ou la batterie est bas, vingt pour cent ou moins.
+
+13
+00:01:49.967 --> 00:01:58.933
+La carte se met à jour toute seule toutes les trente secondes. Dessous, la liste de tous les véhicules dit la même chose, avec l'adresse approchée de chacun.
+
+14
+00:02:00.633 --> 00:02:07.167
+Pour envoyer quelqu'un à une adresse : tapez-la dans Adresse, puis choisissez-la dans les propositions.
+
+15
+00:02:07.467 --> 00:02:18.133
+Pour un type de véhicule précis, un utilitaire, un minibus, choisissez aussi sa Catégorie. Seule la recherche en tient compte : la carte montre toujours toute la flotte.
+
+16
+00:02:18.433 --> 00:02:20.300
+Chercher les plus proches.
+
+17
+00:02:20.600 --> 00:02:26.733
+Les cinq véhicules à l'arrêt les plus rapides à venir s'affichent, avec la distance et le temps par la route.
+
+18
+00:02:27.033 --> 00:02:33.167
+L'adresse apparaît sur la carte. Cliquez sur un véhicule, dans la liste ou sur la carte, pour l'ouvrir.
+
+19
+00:02:33.467 --> 00:02:46.200
+Si l'itinéraire ne répond pas, la distance s'affiche à vol d'oiseau, en attendant. Et un véhicule électrique dont la batterie ne suffit pas pour l'aller-retour, avec vingt pour cent de marge, est signalé : autonomie trop juste.
+
+20
+00:02:46.500 --> 00:02:49.100
+Chaque recherche est notée au journal.
+
+21
+00:02:50.800 --> 00:03:01.900
+Pour un véhicule en réservation, Voir le conducteur donne son nom et son téléphone ; depuis un téléphone, un clic sur le numéro l'appelle. La consultation est notée au journal du véhicule.
+
+22
+00:03:02.200 --> 00:03:11.667
+Puis Envoyer à une adresse : l'adresse cherchée est déjà remplie. Changez-la si besoin, et ajoutez un message si vous le voulez, deux cents caractères au plus.
+
+23
+00:03:11.967 --> 00:03:13.700
+Envoyer l'adresse.
+
+24
+00:03:14.000 --> 00:03:24.333
+Le conducteur reçoit une notification sur l'application mobile, sans l'adresse, et un mail avec l'adresse et un lien vers l'itinéraire. La page vous dit ensuite s'il l'a vue.
+
+25
+00:03:24.633 --> 00:03:33.000
+Pour un véhicule libre, Réserver ce véhicule ouvre le formulaire de réservation, avec ce véhicule, et l'adresse comme destination.
+
+26
+00:03:34.700 --> 00:03:44.000
+Pour le conducteur : la notification ou le mail mènent à la page Une adresse pour vous, avec l'adresse, le message, et qui l'a envoyée.
+
+27
+00:03:44.300 --> 00:03:46.133
+Ouvrir l'itinéraire.
+
+28
+00:03:46.433 --> 00:03:51.967
+Votre première ouverture est notée : la personne qui vous l'a envoyée sait que vous l'avez vue.
+
+29
+00:03:53.667 --> 00:04:02.833
+Zone couverte : dix, quinze ou trente minutes. Ce que les véhicules libres peuvent atteindre en voiture dans ce temps est dessiné sur la carte.
+
+30
+00:04:03.133 --> 00:04:07.233
+Utile pour voir les quartiers qu'aucun véhicule libre ne couvre vite.
+
+31
+00:04:07.533 --> 00:04:14.200
+Masquer retire la zone. Les quinze premiers véhicules libres sont comptés ; au-delà, la page le dit.
+
+32
+00:04:15.900 --> 00:04:26.833
+Les arrêts d'un véhicule : tous les moments où il a été à l'arrêt, où, de quand à quand, et combien de temps. Un arrêt va de l'arrivée d'un trajet au départ du suivant.
+
+33
+00:04:27.133 --> 00:04:38.667
+Sur la carte, cliquez sur un véhicule, puis sur Voir les arrêts : la carte ne les montre jamais d'office. Choisissez la période : sept jours, trente jours ou deux mois.
+
+34
+00:04:38.967 --> 00:04:48.867
+Chaque arrêt a son numéro, le même sur la carte et dans la liste. Cliquez sur un numéro : la carte s'y rend, et l'adresse approchée s'affiche à côté de l'heure.
+
+35
+00:04:49.167 --> 00:05:02.167
+Sur la fiche du véhicule, onglet Historique, le panneau Arrêts reste vide jusqu'au clic sur Voir les arrêts : il montre alors les dix derniers, sur une petite carte. Tout voir ouvre la page entière.
+
+36
+00:05:02.467 --> 00:05:13.367
+Ce qui n'est jamais montré : le parcours, le nom du conducteur, un véhicule de fonction hors d'un prêt accepté, ni les arrêts hors des horaires de travail d'un remisage à domicile.
+
+37
+00:05:13.667 --> 00:05:23.267
+Les arrêts se voient par ceux qui voient la carte, et par la gestion du véhicule sur sa fiche, jamais par un agent. Chaque affichage est noté au journal du véhicule.
+
+38
+00:05:24.967 --> 00:05:38.833
+Pour la flotte : un véhicule libre, garé loin de l'adresse de son site depuis longtemps, a peut-être été oublié ou mal rangé. Resauvia prévient alors la gestion de la flotte, une fois, par mail, avec le lien vers la carte.
+
+39
+00:05:39.133 --> 00:05:44.200
+En bas de la carte : Réglages, véhicule garé loin de son site.
+
+40
+00:05:44.500 --> 00:05:52.800
+La distance en kilomètres, et depuis combien d'heures : cinq kilomètres et douze heures d'office ; zéro pour jamais.
+
+41
+00:05:53.100 --> 00:05:54.567
+Enregistrer.
+
+42
+00:05:54.867 --> 00:06:02.033
+Le site d'un véhicule est le premier lieu de son emplacement ; son adresse se règle dans Administration, Lieux.
+
+43
+00:06:03.733 --> 00:06:14.267
+Une zone est l'endroit où un véhicule doit rester : une commune, un quartier, un dépôt. Un véhicule peut en avoir plusieurs ; arrêté ailleurs trop longtemps, il est signalé.
+
+44
+00:06:14.567 --> 00:06:21.900
+Sur la carte, Zones des véhicules : Nouvelle zone pour en dessiner une, Modifier ou Supprimer sur sa ligne.
+
+45
+00:06:22.200 --> 00:06:30.767
+Puis le délai avant l'alerte, de cinq minutes à trente jours, et Enregistrer. Un arrêt plus court hors de la zone n'est qu'un passage.
+
+46
+00:06:31.067 --> 00:06:35.867
+Qui voit la carte lit les zones ; seule la gestion de la flotte les règle.
+
+47
+00:06:37.567 --> 00:06:44.733
+Donnez-lui un nom, celui que citera le mail d'alerte, puis sa forme : un cercle, ou une forme libre.
+
+48
+00:06:45.033 --> 00:06:52.633
+Un cercle : cliquez sur la carte pour placer son centre, puis réglez son rayon, de cent mètres à cinq cents kilomètres.
+
+49
+00:06:52.933 --> 00:06:58.333
+Cochez les véhicules de la zone, parmi ceux qui ont un boîtier, puis Créer la zone.
+
+50
+00:06:58.633 --> 00:07:08.867
+Une forme libre suit un contour : cliquez sur la carte pour poser chaque point, dans l'ordre, de trois à cinquante points. Un point se déplace en le faisant glisser.
+
+51
+00:07:09.167 --> 00:07:19.167
+Sans la souris : une adresse, puis Centrer sur cette adresse ou Ajouter un point à cette adresse ; un point choisi se déplace avec les flèches du clavier.
+
+52
+00:07:20.867 --> 00:07:29.500
+Resauvia regarde toutes les cinq minutes où chaque véhicule est arrêté. Arrêté hors de toutes ses zones plus longtemps que le délai, il est signalé.
+
+53
+00:07:29.800 --> 00:07:38.633
+La carte le dit en tête, Hors de leur zone, et l'accueil aussi. Sa gestion reçoit un mail, une seule fois, et son journal garde la ligne.
+
+54
+00:07:38.933 --> 00:07:48.633
+Quand il s'arrête de nouveau dans une de ses zones, la ligne devient Revenu dans sa zone. Tout se relit deux mois, dans Zones des véhicules, Sorties de zone.
+
+55
+00:07:48.933 --> 00:07:54.500
+Un véhicule en route n'a pas de position, et une position cachée ne donne jamais d'alerte.
+
+56
+00:07:56.200 --> 00:08:02.700
+Les positions : seulement celles du véhicule à l'arrêt, gardées deux mois par le module Boîtiers des véhicules.
+
+57
+00:08:03.000 --> 00:08:09.933
+Jamais une position hors du temps de travail. Et chaque consultation des arrêts d'un véhicule est notée à son journal.
+
+58
+00:08:10.233 --> 00:08:17.000
+Les itinéraires et les zones sont calculés sur le serveur cartographique de Resauvia, en France, sans aucun nom.
+
+59
+00:08:17.300 --> 00:08:24.400
+Une sortie de zone garde le véhicule et ses heures, jamais sa position, et s'efface deux mois après sa fin.
+
+60
+00:08:24.700 --> 00:08:33.133
+Les adresses envoyées aux conducteurs sont gardées trente jours. Et les conducteurs en sont informés, par ce guide et par la page Données personnelles.

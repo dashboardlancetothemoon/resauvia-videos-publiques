@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.133
+Avec ce module, l'atelier tient ses pièces : leur stock, leurs mouvements, leur prix moyen, et ce qu'il faut commander. Tout est dans Traiter, Magasin.
+
+2
+00:00:11.833 --> 00:00:23.967
+La gestion du magasin, et le gestionnaire d'atelier, tiennent le catalogue et les magasins, entrent le stock, comptent et transfèrent. Le mécanicien sort une pièce sur un ordre de travail, et la rend.
+
+3
+00:00:25.667 --> 00:00:34.833
+Onglet Magasins, Ajouter un magasin : son nom et son lieu. Un seul suffit ; avec plusieurs, chaque pièce a un stock par magasin.
+
+4
+00:00:36.533 --> 00:00:47.900
+Le magasin montre chaque pièce et son stock, tous magasins réunis. La colonne Réapprovisionnement dit ce qu'il faut commander, et le filtre À réapprovisionner ne garde que ces pièces.
+
+5
+00:00:48.200 --> 00:00:59.133
+Nouvelle pièce : sa référence, sa désignation, son unité, son fournisseur habituel, et son seuil. Au seuil ou dessous, elle est à commander.
+
+6
+00:01:00.833 --> 00:01:13.300
+La fiche d'une pièce montre son stock par magasin, son prix moyen et la valeur de son stock. Entrée en stock : le magasin, la quantité, le prix d'achat hors taxes, le fournisseur.
+
+7
+00:01:13.600 --> 00:01:21.733
+Inventaire : la quantité comptée remplace le stock, et l'écart est gardé. Transfert : d'un magasin à l'autre.
+
+8
+00:01:22.033 --> 00:01:27.400
+Le prix moyen pondéré suit chaque entrée chiffrée, et une sortie se fait à ce prix.
+
+9
+00:01:29.100 --> 00:01:39.300
+Sur l'ordre de travail, panneau Le travail : Sortir ou rendre une pièce du magasin. La pièce, la quantité, puis Sortir la pièce.
+
+10
+00:01:39.600 --> 00:01:47.733
+Le stock baisse, et la pièce compte dans le coût de l'ordre, au prix moyen du moment. Sortie par erreur : Rendre au magasin.
+
+11
+00:01:49.433 --> 00:02:01.100
+Avant l'ouverture, votre magasin se reprend dans le dossier de préparation, avec le support de Resauvia : vos magasins, vos pièces avec leur prix moyen et leur seuil, et le stock de départ compté.
+
+12
+00:02:01.400 --> 00:02:06.100
+Chaque ligne du stock de départ fait un inventaire, retrouvé dans les mouvements.
+
+13
+00:02:07.800 --> 00:02:19.900
+Onglet Mouvements : chaque entrée, sortie, retour, transfert et inventaire, avec sa date, sa quantité et son prix. La liste se cherche, se filtre et s'exporte.
+
+14
+00:02:21.600 --> 00:02:28.367
+Et les fournisseurs se tiennent dans Traiter, Atelier, Fournisseurs, avec leur SIRET et leur contact.

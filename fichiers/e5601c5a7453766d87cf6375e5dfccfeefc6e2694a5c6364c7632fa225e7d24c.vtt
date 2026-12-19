@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:07.300
+Avec ce module, vous décrivez un cours une fois, puis vous créez toutes ses séances d'un semestre en une fois.
+
+2
+00:00:07.600 --> 00:00:17.667
+Tout se fait dans Piloter, Programmation des cours : les modèles de cours, la création de leurs séances, la reconduction d'un cours, et la recopie de tout l'emploi du temps.
+
+3
+00:00:19.367 --> 00:00:27.400
+La programmation, avec le droit Programmer les enseignements, tient les modèles et crée leurs séances ; l'administrateur aussi.
+
+4
+00:00:27.700 --> 00:00:34.567
+Pour tous les autres, chaque séance est une réservation ordinaire : mêmes règles, même validation, mêmes mails.
+
+5
+00:00:36.267 --> 00:00:44.167
+Piloter, Programmation des cours, Nouveau modèle. Donnez son nom, et le nombre de séances, ou leur durée totale.
+
+6
+00:00:44.467 --> 00:00:55.800
+Choisissez le rythme : les jours de la semaine, chaque semaine ou une semaine sur deux, trois ou quatre. Puis l'heure de début, la durée d'une séance et le nombre de participants.
+
+7
+00:00:56.100 --> 00:01:06.733
+Choisissez jusqu'à trois salles souhaitées, dans l'ordre, et des critères pour qu'une autre salle soit proposée quand elles sont prises. Les jours fériés et les vacances scolaires sont sautés d'office.
+
+8
+00:01:07.033 --> 00:01:15.567
+Pour un cours le lundi en semaine un et le mardi en semaine deux : Un cycle de semaines, jusqu'à quatre, avec un créneau par ligne.
+
+9
+00:01:17.267 --> 00:01:26.800
+Ouvrez le modèle, Créer les séances. Donnez le premier et le dernier jour de la période, une salle ou La plus libre, et les fermetures de l'établissement.
+
+10
+00:01:27.100 --> 00:01:38.833
+Calculer les séances : chacune s'affiche avec ses contrôles. Une séance libre est cochée d'office ; une séance en conflit ne l'est pas. Retoucher change sa date, son heure ou sa durée.
+
+11
+00:01:39.133 --> 00:01:45.267
+Choisissez Pour qui, puis Créer les séances : elles forment une série, avec un seul mail.
+
+12
+00:01:45.567 --> 00:01:50.833
+Le bilan dit combien de séances sont créées, et lesquelles sont laissées, avec leur raison.
+
+13
+00:01:52.533 --> 00:02:02.600
+L'année suivante, ouvrez le modèle, Reconduire : les séances de sa dernière création sont proposées un an plus tard, même jour, même heure, même salle.
+
+14
+00:02:02.900 --> 00:02:08.300
+Retouchez ce qui change, puis Créer les séances : rien n'est créé avant.
+
+15
+00:02:10.000 --> 00:02:17.833
+Pour tout l'emploi du temps : Recopier l'emploi du temps, la nouvelle période et ses fermetures, puis Recopier tous les cours.
+
+16
+00:02:18.133 --> 00:02:28.267
+Chaque cours est reconduit dans la même salle ; une séance en conflit n'est pas créée, et le bilan de chaque cours le dit. Vingt cours par passe : Continuer la recopie fait la suite.
+
+17
+00:02:29.967 --> 00:02:39.633
+Le panneau Séances créées du modèle montre ses dernières créations ; Voir la série ouvre toutes leurs dates. Et la fiche d'une séance dit de quel modèle elle vient.
+
+18
+00:02:39.933 --> 00:02:43.700
+Supprimer un modèle garde les réservations déjà créées.

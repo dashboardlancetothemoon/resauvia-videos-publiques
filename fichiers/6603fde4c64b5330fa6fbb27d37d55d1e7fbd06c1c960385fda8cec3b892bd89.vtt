@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:15.133
+Avec ce module, Resauvia se relie aux autres outils de votre organisation, comme le site web ou le logiciel RH : ils lisent les réservations, les salles et leurs disponibilités, et déposent des demandes de réservation. Chaque outil a son jeton.
+
+2
+00:00:16.833 --> 00:00:29.933
+Administration, Connexions, API, Nouveau jeton. Son nom : l'outil qui appellera, un jeton par outil. Ce qu'il permet : lecture seule, ou lecture et demandes de réservation.
+
+3
+00:00:30.233 --> 00:00:40.533
+Au nom de : le compte dont il prend les droits et les règles, un compte fait pour l'outil, jamais un compte qui administre. Puis son dernier jour, un an d'office.
+
+4
+00:00:40.833 --> 00:00:47.367
+Créer le jeton, puis Copier le jeton, et donnez-le à qui branche l'outil : il ne sera plus affiché.
+
+5
+00:00:47.667 --> 00:00:57.433
+Révoquer l'arrête tout de suite. Passé son dernier jour, il est expiré : créez-en un nouveau avant. Et chaque jeton créé ou révoqué prévient l'équipe de sécurité.
+
+6
+00:00:59.133 --> 00:01:10.467
+La colonne Dernier appel dit quand un outil a appelé ; l'Historique, les demandes déposées et les refus ; Exporter les appels, chaque appel des quatre-vingt-dix derniers jours.
+
+7
+00:01:10.767 --> 00:01:16.033
+Jamais de nom de personne. Et au plus soixante appels par minute et par jeton.
