@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.733
+Avec ce module, l'atelier tient ses marchés : leurs lots, leurs prix, ce qui y est commandé, sans jamais dépasser leur maximum. Tout est dans Traiter, Marchés.
+
+2
+00:00:12.433 --> 00:00:22.833
+La gestion des marchés, et le gestionnaire d'atelier, tiennent les marchés, leurs lots et leurs prix, et passent les bons de commande. Les titulaires sont des fournisseurs de l'atelier.
+
+3
+00:00:24.533 --> 00:00:32.433
+Traiter, Marchés, Nouveau marché : son numéro, son objet, ses dates. Il est créé avec un lot unique.
+
+4
+00:00:32.733 --> 00:00:42.700
+Complétez le lot : son titulaire, son maximum hors taxes, et ce qui était déjà engagé avant Resauvia. Pour un marché alloti, Ajouter un lot.
+
+5
+00:00:44.400 --> 00:00:55.433
+Un marché reconductible se règle dans Reconductions : tacite ou expresse, la fin de la période initiale, la durée d'une reconduction, et un rappel avant chaque échéance.
+
+6
+00:00:55.733 --> 00:01:09.000
+Le panneau Durée et reconductions montre chaque période et la prochaine échéance. Tacite, la période suivante s'enchaîne, sauf Ne pas reconduire ; expresse, le marché finit, sauf Reconduire.
+
+7
+00:01:10.700 --> 00:01:20.033
+Un avenant signé se note dans le panneau Avenants : sa date, son objet, et ce qu'il change, le nouveau maximum d'un lot ou la nouvelle fin du marché.
+
+8
+00:01:20.333 --> 00:01:25.833
+Au-delà de dix pour cent du maximum initial, avenants cumulés, l'écran le signale.
+
+9
+00:01:27.533 --> 00:01:38.867
+La jauge d'un lot compare ce qui est engagé, avec ce qui l'était avant Resauvia, à son maximum. À quatre-vingts pour cent, il est bientôt atteint ; atteint, plus rien ne se commande.
+
+10
+00:01:40.567 --> 00:01:51.367
+Avant l'ouverture, vos marchés en cours se reprennent dans le dossier de préparation, avec le support de Resauvia : les marchés, leurs lots avec ce qui y est déjà engagé, et leurs prix.
+
+11
+00:01:53.067 --> 00:02:03.200
+Le bordereau des prix d'un lot : ses prix hors taxes et leur TVA. Ajouter des prix colle les lignes d'un tableur ; Retirer enlève un prix des nouveaux bons.
+
+12
+00:02:04.900 --> 00:02:17.600
+Nouveau bon : le marché, son lot et l'objet. Ajoutez ses lignes, un prix du bordereau et sa quantité, puis Émettre le bon : il compte dans la jauge, et Imprimer donne le bon à envoyer.
+
+13
+00:02:17.900 --> 00:02:25.333
+Chaque ligne est arrondie au centime, puis additionnée. Un bon émis garde ses montants, même réimprimé plus tard.
+
+14
+00:02:25.633 --> 00:02:35.933
+Ensuite, Noter reçu, ou Annuler le bon. Un bon qui dépasserait le maximum, sur un marché fini ou sans titulaire, ne s'émet pas : l'écran le dit.
+
+15
+00:02:37.633 --> 00:02:45.767
+Et pour sous-traiter un ordre de travail : panneau Sous-traitance, Commander sur un marché. Le montant du bon entre dans le coût de l'ordre.
+
+16
+00:02:46.067 --> 00:02:53.267
+Un ordre qui a un bon émis ne s'annule pas : annulez d'abord le bon. S'il est déjà reçu, clôturez l'ordre.
+
+17
+00:02:53.567 --> 00:02:58.567
+Une fois l'ordre clos, un bon émis ne s'annule plus : notez-le reçu.

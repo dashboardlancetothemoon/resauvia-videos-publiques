@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:07.767
+Avec ce module, vos réservations et l'occupation des ressources arrivent dans Power BI, Excel, Tableau ou Qlik.
+
+2
+00:00:08.067 --> 00:00:12.500
+Le flux est en lecture seule, et ne contient jamais de nom de personne.
+
+3
+00:00:14.200 --> 00:00:20.633
+Pour l'administration : Administration, Connexions, Power BI, panneau Nouvel accès.
+
+4
+00:00:20.933 --> 00:00:27.867
+Le nom de l'accès : l'outil qui lira, par exemple Power BI de la DSI. Un accès par outil.
+
+5
+00:00:28.167 --> 00:00:32.467
+Valable jusqu'au : un an d'office, deux au plus.
+
+6
+00:00:32.767 --> 00:00:42.067
+Créer l'accès : votre mot de passe peut vous être redemandé. Le jeton s'affiche : Copier le jeton, et gardez-le ; il ne sera plus affiché.
+
+7
+00:00:42.367 --> 00:00:49.867
+Révoquer : l'outil ne lit plus rien, tout de suite. Un accès révoqué ne se rétablit pas : créez-en un autre.
+
+8
+00:00:50.167 --> 00:00:58.833
+Chaque accès créé ou révoqué prévient l'équipe de sécurité par mail. Et la dernière lecture dit quand l'outil a lu les données pour la dernière fois.
+
+9
+00:00:59.133 --> 00:01:09.533
+À la fin d'un accès, l'outil ne lit plus rien. Les administrateurs reçoivent un mail trente jours, puis sept jours avant : créez un nouvel accès, et mettez son jeton dans l'outil.
+
+10
+00:01:11.233 --> 00:01:20.867
+Dans Power BI Desktop : Obtenir les données, Flux OData, et collez l'adresse du flux, avec Copier l'adresse sur la page Power BI de Resauvia.
+
+11
+00:01:21.167 --> 00:01:27.367
+Authentification De base : nom d'utilisateur resauvia, et le jeton comme mot de passe.
+
+12
+00:01:27.667 --> 00:01:35.467
+Cochez les tables, puis Charger. Publiez le rapport : Power BI actualise les données selon la planification choisie.
+
+13
+00:01:35.767 --> 00:01:40.833
+Pour le taux d'occupation d'une salle : les tables Occupations et Ressources.
+
+14
+00:01:41.133 --> 00:01:48.133
+Pour les réservations par service : Reservations et Services. Pour les sites et bâtiments : Lieux.
+
+15
+00:01:48.433 --> 00:01:55.933
+Dans Excel : Données, Obtenir des données, À partir d'un flux OData, même adresse, même jeton.
+
+16
+00:01:56.233 --> 00:02:04.233
+Un serveur dans votre réseau, pas joignable depuis Internet : votre service informatique installe la passerelle de données locale de Microsoft.
+
+17
+00:02:04.533 --> 00:02:13.267
+Un outil peut faire soixante appels par minute et par accès. Une grande base se lit quand même en entier : la suite attend la minute suivante.
+
+18
+00:02:13.567 --> 00:02:23.133
+Et jamais de nom de personne ni l'objet des réservations : seulement leur numéro, leurs dates, leur état, leur catégorie, et le service du bénéficiaire.
