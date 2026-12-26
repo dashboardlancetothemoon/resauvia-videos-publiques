@@ -1,0 +1,125 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:10.867
+Avec ce module, les membres d'une association, d'un comité ou d'une entreprise partenaire réservent et paient leurs places de navette, sur une page à eux, sans compte.
+
+2
+00:00:11.167 --> 00:00:17.133
+Le service des navettes ouvre la page et importe les membres ; l'administration règle le paiement.
+
+3
+00:00:18.833 --> 00:00:23.533
+Sur la page de sa structure, le membre donne son adresse mail et son nom.
+
+4
+00:00:23.833 --> 00:00:31.467
+Recevoir mon lien : s'il est dans la liste, il reçoit un lien, valable deux heures. La page répond pareil dans tous les cas.
+
+5
+00:00:31.767 --> 00:00:36.667
+Avec ce lien, il choisit la ligne, le jour, et le nombre de places.
+
+6
+00:00:36.967 --> 00:00:42.300
+Puis le départ : les places libres sont écrites. Et le retour, s'il le veut.
+
+7
+00:00:42.600 --> 00:00:47.433
+Payer par carte : les places sont tenues pendant le paiement, trente minutes.
+
+8
+00:00:47.733 --> 00:00:55.400
+Revenu en arrière ? Avec les mêmes choix, le membre retrouve son paiement. Avec d'autres choix, les premières places sont rendues.
+
+9
+00:00:55.700 --> 00:01:02.767
+Paiement reçu : un mail de confirmation, avec le lien Ma réservation. Et un rappel la veille du départ.
+
+10
+00:01:03.067 --> 00:01:12.800
+Pour annuler : Ma réservation, Annuler ma réservation. Remboursé jusqu'au délai de la structure ; ensuite, la place est rendue sans remboursement.
+
+11
+00:01:14.500 --> 00:01:19.900
+Pour le service des navettes : Traiter, Navette des membres, Nouvelle structure.
+
+12
+00:01:20.200 --> 00:01:24.733
+Le nom, et l'adresse de sa page : c'est l'adresse à donner aux membres.
+
+13
+00:01:25.033 --> 00:01:33.700
+Le bilan mensuel, si vous voulez : une adresse de la structure, qui reçoit le premier du mois les réservations, les places et les montants du mois passé.
+
+14
+00:01:34.000 --> 00:01:42.533
+Le prix d'une place, par trajet : un aller-retour compte deux trajets. Et le remboursement, jusqu'à tant d'heures avant le départ.
+
+15
+00:01:42.833 --> 00:01:47.433
+Les lignes ouvertes aux membres : aucune cochée, ce sont toutes les lignes.
+
+16
+00:01:47.733 --> 00:01:49.933
+Puis Créer la structure.
+
+17
+00:01:51.633 --> 00:02:01.367
+Sur la fiche de la structure, panneau Membres : collez la liste depuis Excel, avec les colonnes nom, prénom et adresse mail ; ou choisissez un fichier CSV.
+
+18
+00:02:01.667 --> 00:02:07.767
+Vérifier : ce qui sera ajouté, modifié ou retiré. Rien n'est écrit.
+
+19
+00:02:08.067 --> 00:02:13.900
+Importer : la nouvelle liste remplace l'ancienne. Les réservations déjà faites restent.
+
+20
+00:02:15.600 --> 00:02:21.933
+Navette des membres, Réservations des membres : toutes les réservations, avec la recherche et l'export.
+
+21
+00:02:22.233 --> 00:02:30.033
+Une navette supprimée ? Sur la réservation, Annuler et rembourser : toujours remboursée en entier, et le membre est prévenu.
+
+22
+00:02:30.333 --> 00:02:36.367
+Les passagers d'un départ sont aussi dans Traiter, Passagers ; l'annuler là le rembourse aussi.
+
+23
+00:02:36.667 --> 00:02:44.300
+Un paiement abandonné : les places reviennent d'elles-mêmes. Et une structure qui a des réservations ne se supprime pas : elle se ferme.
+
+24
+00:02:44.600 --> 00:02:55.800
+Un paiement arrivé trop tard est remboursé en entier, et un mail vous prévient. S'il dit : à rembourser, et que rien ne suit le lendemain, remboursez dans le compte Stripe de la structure.
+
+25
+00:02:57.500 --> 00:03:02.200
+L'argent va sur le compte Stripe de la structure ; Resauvia n'en garde rien.
+
+26
+00:03:02.500 --> 00:03:09.233
+L'administration règle chaque structure dans Administration, Connexions, Paiement en ligne, Stripe.
+
+27
+00:03:09.533 --> 00:03:16.033
+Dans le compte Stripe de la structure, ajoutez une destination de webhook, avec l'adresse de notification montrée.
+
+28
+00:03:16.333 --> 00:03:20.800
+Collez la clé secrète, et le secret de signature de cette destination.
+
+29
+00:03:21.100 --> 00:03:26.500
+Enregistrer le paiement : votre mot de passe est redemandé, et l'état passe à Prêt.
+
+30
+00:03:26.800 --> 00:03:32.267
+Puis Tester la clé : Stripe dit s'il l'accepte, en mode test ou réel.
+
+31
+00:03:32.567 --> 00:03:38.600
+Chaque réglage est noté, et les administrateurs reçoivent une alerte de sécurité à chaque changement.
